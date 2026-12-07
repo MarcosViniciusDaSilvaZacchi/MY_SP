@@ -9,7 +9,7 @@ const { spawn, execSync } = require('child_process');
 const fs = require('fs');
 const path = require('path');
 
-const ROOT = __dirname;
+const ROOT = path.join(__dirname, '..');
 const args = process.argv.slice(2);
 const installOnly = args.includes('--install-only');
 const noKillPorts = args.includes('--no-kill-ports');

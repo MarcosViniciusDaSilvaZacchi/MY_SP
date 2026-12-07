@@ -174,4 +174,11 @@ Todas as chamadas passam pelo API Gateway, com o cabeçalho `X-Device-Key`. Essa
 | `POST` | `/api/dispositivos/{id}/sync` | A cada 500 ms. Envia `{ firmware, ip, rssi, cancela, sensores: { ENTRADA: { distanciaCm, presenca }, SAIDA: {...} } }` e recebe `{ comando: { id, acao, sentido } \| null }` |
 | `POST` | `/api/dispositivos/{id}/eventos` | Quando algo muda: `VEICULO_DETECTADO`, `VEICULO_SAIU`, `CANCELA_ABERTA`, `CANCELA_FECHADA`, `COMANDO_RECUSADO` (com `comandoId` quando confirma um comando) |
 
-Detalhes do serviço: `docs/api-contracts.md` (seção Dispositivos).
+Detalhes do serviço: [`docs/api/contratos-da-api.md`](../docs/api/contratos-da-api.md) (seção Dispositivos).
+
+## 7. Esquemas visuais
+
+Na pasta [`docs/`](docs/) há duas páginas para abrir no navegador:
+
+- [`esquema-ligacoes.html`](docs/esquema-ligacoes.html): esquema das ligações na protoboard;
+- [`ligacao-cancela-esp32.html`](docs/ligacao-cancela-esp32.html): guia visual da ligação da cancela.

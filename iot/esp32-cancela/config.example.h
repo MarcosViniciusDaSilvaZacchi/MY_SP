@@ -30,6 +30,6 @@
 
 // Identificação do dispositivo (Wi-Fi). Nos modos Bluetooth/USB quem usa o
 // id e a chave é a ponte (--id / --chave). A chave deve ser igual à
-// DEVICE_API_KEY do sistema (padrão do iniciar.js: my-parking-esp32-key).
+// DEVICE_API_KEY do sistema (padrão do scripts/iniciar.js: my-parking-esp32-key).
 #define DEVICE_ID  "esp32-cancela-01"
 #define DEVICE_KEY "my-parking-esp32-key"
